@@ -3,7 +3,7 @@
 Tek bir ilkel hücreden gerçek bir canlıya uzanan, tarayıcıda oynanan bir evrim oyunu.
 *An evolution game in the browser: from a single primitive cell to a living creature.*
 
-**Oyna / Play:** https://efegencer06-ai.github.io/cell-simulator/
+**Oyna / Play:** https://efegencer06.github.io/cell-simulator/
 
 ![Oynanış](gameplay.gif)
 
